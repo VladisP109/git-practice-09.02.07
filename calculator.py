@@ -3,10 +3,13 @@ while True:
         a = int(input("Введите число: "))
         b = int(input("Введите другое число: "))
 
-        selection = input("Выберите операцию (+, *, /): ")
+        selection = input("Выберите операцию (+, -, *, /): ")
 
         if selection == '+':
             print(f"{a} + {b} = {a+b}")
+            break
+        elif selection == '-':
+            print(f"{a} - {b} = {a-b}")
             break
         elif selection == '*':
             print(f"{a} * {b} = {a*b}")
